@@ -1,0 +1,7 @@
+<resources>
+    <color name="dark_bg">#1E2A2E</color>
+    <color name="button_bg">#2F3E45</color>
+    <color name="accent">#00BCD4</color>
+    <color name="gray_hint">#A9B0B3</color>
+    <color name="white">#FFFFFF</color>
+</resources>
